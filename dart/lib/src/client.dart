@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/asnlookup?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [asn] (required) - The ASN you want to get information about
+/// * [asn] (required) - The ASN you want to get information about, such as AS15169, AS 15169, ASN15169 or 15169
 class AsnlookupClient {
   final String apiKey;
   final String baseUrl;
