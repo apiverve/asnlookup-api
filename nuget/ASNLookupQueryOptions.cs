@@ -11,7 +11,7 @@ namespace APIVerve.API.ASNLookup
     public class ASNLookupQueryOptions
     {
         /// <summary>
-        /// The ASN you want to get information about
+        /// The ASN you want to get information about, such as AS15169, AS 15169, ASN15169 or 15169
         /// </summary>
         [JsonProperty("asn")]
         public string Asn { get; set; }
