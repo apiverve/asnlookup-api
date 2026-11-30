@@ -30,7 +30,9 @@ paths:
           schema:
             type: string
           required: true
-          description: The ASN you want to get information about
+          description: >-
+            The ASN you want to get information about, such as AS15169, AS
+            15169, ASN15169 or 15169
           example: AS15169
       responses:
         '200':
